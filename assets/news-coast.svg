@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600" fill="none">
+  <defs><linearGradient id="sea" x1="450" y1="0" x2="450" y2="600" gradientUnits="userSpaceOnUse"><stop stop-color="#8DC5BE"/><stop offset="1" stop-color="#26787D"/></linearGradient></defs>
+  <path fill="url(#sea)" d="M0 0h900v600H0z"/>
+  <path fill="#E6D5AC" d="M0 0h481c-38 81-71 150-98 208-35 77-46 147-34 212 11 60 47 120 107 180H0V0Z"/>
+  <path fill="#416F53" d="M0 0h333c-52 58-88 122-106 193-19 78-17 151 4 220-61-32-126-36-195-11L0 0Zm0 493c53-47 111-69 173-65 67 5 124 39 171 103 17 23 38 46 63 69H0v-107Z"/>
+  <path fill="#72925F" d="M0 109c65-33 126-37 183-11 39 17 70 45 93 84-89 2-164 23-225 64-19 13-36 26-51 40V109Zm0 366c63-26 117-30 162-13 42 16 81 51 115 106-83-21-176-13-277 24V475Z"/>
+  <path stroke="#D3E5C7" stroke-width="5" stroke-linecap="round" d="M501 0c-45 76-81 151-107 224m159-75c-50 84-88 166-113 246m184-112c-52 84-82 166-91 246m170-84c-31 55-47 107-47 158"/>
+  <path fill="#F2D294" d="M650 89c8-19 16-19 24 0-8 19-16 19-24 0Zm99 202c7-15 13-15 20 0-7 15-13 15-20 0Z"/>
+  <path stroke="#BFE0CF" stroke-opacity=".55" stroke-width="5" d="M576 520h101m48 0h91M678 560h145"/>
+</svg>
